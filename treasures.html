@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Hruday Natakam">
+    <title>Treasure Hunter | By Hruday Natakam</title>
+    <link rel="stylesheet" href="gamestyle.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1>Treasure Hunter Game</h1>
+    </header>
+    <div id="game-container">
+        <div id="table-container">
+            <div id="status-info">Status Information</div>
+            <table id="grid-container">
+            </table>
+            <div id="button-container">
+                <button id="end-setup-btn">PLAY</button>
+                <button id="end-play-btn">END</button>
+            </div>
+        </div>
+        <div id="instructions">
+            <h2>Instructions</h2>
+            <p>Place treasures on the grid by clicking on cells and typing below keys:</p>
+            <ul>
+                <li>5 - diamond <img src="dia.png" alt="diamond" title="&copy;www.cleanpng.com"></li>
+                <li>6 - coins <img src="coin.png" alt="coins" title="&copy;www.cleanpng.com"></li>
+                <li>7 - crystals <img src="crystals.png" alt="crystals" title="&copy;www.cleanpng.com"></li>
+                <li>8 - chest <img src="chest.png" alt="chest" title="&copy;www.cleanpng.com"></li>
+                <li>o - monster <img src="monster.png" alt="monster" title="&copy;www.cleanpng.com"></li>
+                <li>h - hunter <img src="hunter.png" alt="hunter" title="&copy;www.cleanpng.com"></li>
+            </ul>
+            <p>Once setup is complete, click <b>Play</b> to start the game.</p>
+            <p>During the play stage, use <b>W A S D keys</b> to move the treasure hunter.</p>
+            <p>Collect treasures to earn points, avoid Monsters!</p>
+            <p>End the play stage by clicking <b>End</b> when you're done.</p>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="footer">
+            <h5>Made by
+            <a rel="noreferrer" target="_blank" href="https://student.csc.liv.ac.uk/~sghnatak/">Hruday Natakam</a> 
+            &copy; 2024</h5>
+        </div>
+    </footer>
+
+    <script src="treasures.js"></script>
+    <script>
+        // Initialize the game
+        gameLogic.init();
+    </script>
+</body>
+</html>
